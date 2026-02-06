@@ -1,0 +1,143 @@
+<div class="admin-container">
+      <header class="admin-header">
+        <h1>🔧 لوحة التحكم - إدارة المدونة</h1>
+        <p>إضافة وتعديل وحذف المقالات</p>
+      </header>
+
+      <div class="admin-content">
+        <!-- Add/Edit Form -->
+        <section class="form-section">
+          <h2>{{ isEditing ? 'تعديل المقال' : 'إضافة مقال جديد' }}</h2>
+
+          <form (ngSubmit)="onSubmit()" #postForm="ngForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>العنوان بالعربية *</label>
+                <input
+                  type="text"
+                  [(ngModel)]="currentPost.titleAr"
+                  name="titleAr"
+                  required
+                  placeholder="عنوان المقال بالعربية"
+                >
+              </div>
+
+              <div class="form-group">
+                <label>العنوان بالإنجليزية *</label>
+                <input
+                  type="text"
+                  [(ngModel)]="currentPost.title"
+                  name="title"
+                  required
+                  placeholder="Article Title in English"
+                >
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>رابط الصورة *</label>
+              <input
+                type="url"
+                [(ngModel)]="currentPost.imageUrl"
+                name="imageUrl"
+                required
+                placeholder="https://example.com/image.jpg"
+              >
+              <small>استخدم رابط صورة من Unsplash أو أي موقع آخر</small>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>المحتوى بالعربية *</label>
+                <textarea
+                  [(ngModel)]="currentPost.contentAr"
+                  name="contentAr"
+                  required
+                  rows="6"
+                  placeholder="اكتب محتوى المقال بالعربية هنا..."
+                ></textarea>
+              </div>
+
+              <div class="form-group">
+                <label>المحتوى بالإنجليزية *</label>
+                <textarea
+                  [(ngModel)]="currentPost.content"
+                  name="content"
+                  required
+                  rows="6"
+                  placeholder="Write article content in English here..."
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button
+                type="submit"
+                class="btn btn-primary"
+                [disabled]="!postForm.valid || isSubmitting"
+              >
+                {{ isSubmitting ? 'جاري الحفظ...' : (isEditing ? 'تحديث المقال' : 'نشر المقال') }}
+              </button>
+
+              <button
+                *ngIf="isEditing"
+                type="button"
+                class="btn btn-secondary"
+                (click)="cancelEdit()"
+              >
+                إلغاء التعديل
+              </button>
+            </div>
+
+            <div *ngIf="showSuccess" class="alert alert-success">
+              ✓ {{ successMessage }}
+            </div>
+          </form>
+        </section>
+
+        <!-- Posts List -->
+        <section class="posts-section">
+          <h2>المقالات المنشورة ({{ posts.length }})</h2>
+
+          <div *ngIf="isLoading" class="loading">
+            <div class="spinner"></div>
+            <p>جاري تحميل المقالات...</p>
+          </div>
+
+          <div *ngIf="!isLoading && posts.length === 0" class="no-posts">
+            <p>لا توجد مقالات حالياً. ابدأ بإضافة مقال جديد!</p>
+          </div>
+
+          <div class="posts-table" *ngIf="!isLoading && posts.length > 0">
+            <div class="post-item" *ngFor="let post of posts">
+              <div class="post-image">
+                <img [src]="post.imageUrl" [alt]="post.titleAr">
+              </div>
+
+              <div class="post-info">
+                <h3>{{ post.titleAr }}</h3>
+                <p class="post-date">{{ formatDate(post.createdAt) }}</p>
+                <p class="post-excerpt">{{ getExcerpt(post.contentAr) }}</p>
+              </div>
+
+              <div class="post-actions">
+                <button
+                  class="btn btn-edit"
+                  (click)="editPost(post)"
+                  title="تعديل"
+                >
+                  ✏️ تعديل
+                </button>
+                <button
+                  class="btn btn-delete"
+                  (click)="deletePost(post)"
+                  title="حذف"
+                >
+                  🗑️ حذف
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>

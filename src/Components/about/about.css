@@ -1,0 +1,403 @@
+/* ============================================
+   PREMIUM PARTNERS SECTION
+   ============================================ */
+
+.partners-section-premium {
+  position: relative;
+  padding: 8rem 2rem;
+  background: linear-gradient(180deg, #0a0e27 0%, #1a1f3a 50%, #0a0e27 100%);
+  overflow: hidden;
+}
+
+/* Animated Background */
+.partners-section-premium::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background:
+    radial-gradient(circle at 20% 50%, rgba(168, 168, 120, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(168, 168, 120, 0.15) 0%, transparent 50%);
+  animation: bgPulse 10s ease-in-out infinite;
+}
+
+@keyframes bgPulse {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+/* ============================================
+   HEADER
+   ============================================ */
+
+.partners-header {
+  text-align: center;
+  margin-bottom: 5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.partners-badge {
+  display: inline-block;
+  padding: 0.5rem 1.5rem;
+  background: linear-gradient(135deg, rgba(168, 168, 120, 0.2), rgba(168, 168, 120, 0.1));
+  border: 1px solid rgba(168, 168, 120, 0.3);
+  border-radius: 50px;
+  color: #a8a878;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.partners-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+  animation: fadeInUp 0.8s ease-out 0.2s both;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #a8a878 0%, #d4d4a8 50%, #a8a878 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: gradientShift 3s ease infinite;
+}
+
+@keyframes gradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.partners-subtitle {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.7);
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  line-height: 1.6;
+  animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+
+.title-underline {
+  width: 100px;
+  height: 4px;
+  background: linear-gradient(90deg, transparent, #a8a878, transparent);
+  margin: 0 auto;
+  border-radius: 10px;
+  animation: expandWidth 1s ease-out 0.6s both;
+}
+
+@keyframes expandWidth {
+  from { width: 0; }
+  to { width: 100px; }
+}
+
+/* ============================================
+   3D SLIDER
+   ============================================ */
+
+.partners-slider-3d {
+  position: relative;
+  padding: 3rem 0;
+  overflow: hidden;
+}
+
+/* Decorative Floating Shapes */
+.slider-bg-decoration {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.floating-shape {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.3;
+}
+
+.shape-1 {
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, #a8a878, transparent);
+  top: -100px;
+  left: 10%;
+  animation: float1 15s ease-in-out infinite;
+}
+
+.shape-2 {
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, #6b6b4a, transparent);
+  bottom: -150px;
+  right: 10%;
+  animation: float2 20s ease-in-out infinite;
+}
+
+.shape-3 {
+  width: 250px;
+  height: 250px;
+  background: radial-gradient(circle, #a8a878, transparent);
+  top: 50%;
+  left: 50%;
+  animation: float3 18s ease-in-out infinite;
+}
+
+@keyframes float1 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(50px, -50px) scale(1.2); }
+}
+
+@keyframes float2 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-30px, 30px) scale(1.1); }
+}
+
+@keyframes float3 {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); }
+  50% { transform: translate(calc(-50% + 40px), calc(-50% - 40px)) scale(0.9); }
+}
+
+/* Partners Track */
+.partners-track-3d {
+  display: flex;
+  gap: 2.5rem;
+  animation: scroll3d 40s linear infinite;
+  will-change: transform;
+}
+
+.partners-track-3d:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scroll3d {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ============================================
+   PARTNER CARDS - 3D EFFECT
+   ============================================ */
+
+.partner-card {
+  flex-shrink: 0;
+  width: 280px;
+  height: 180px;
+  perspective: 1000px;
+}
+
+.partner-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  overflow: hidden;
+  transform-style: preserve-3d;
+}
+
+/* Glow Effect */
+.partner-glow {
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(135deg, #a8a878, #6b6b4a, #a8a878);
+  border-radius: 20px;
+  opacity: 0;
+  filter: blur(15px);
+  transition: opacity 0.5s;
+  z-index: -1;
+}
+
+.partner-card:hover .partner-glow {
+  opacity: 0.6;
+  animation: rotateBorder 3s linear infinite;
+}
+
+@keyframes rotateBorder {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Card Hover */
+.partner-card:hover .partner-card-inner {
+  transform: translateY(-15px) rotateX(5deg) rotateY(-5deg) scale(1.05);
+  box-shadow:
+    0 30px 60px rgba(168, 168, 120, 0.3),
+    0 0 50px rgba(168, 168, 120, 0.2);
+  border-color: rgba(168, 168, 120, 0.5);
+}
+
+/* Image */
+.partner-card-inner img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: brightness(0.8) grayscale(100%);
+  transition: all 0.5s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.partner-card:hover .partner-card-inner img {
+  filter: brightness(1) grayscale(0%);
+  transform: scale(1.1);
+}
+
+/* Overlay */
+.partner-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+  padding: 1rem;
+  transform: translateY(100%);
+  transition: transform 0.4s ease;
+}
+
+.partner-card:hover .partner-overlay {
+  transform: translateY(0);
+}
+
+.partner-name {
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* ============================================
+   STATS COUNTER
+   ============================================ */
+
+.partners-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 3rem;
+  margin-top: 5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.stat-item {
+  text-align: center;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(168, 168, 120, 0.2);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.stat-item:hover {
+  transform: translateY(-10px);
+  border-color: rgba(168, 168, 120, 0.5);
+  box-shadow: 0 15px 40px rgba(168, 168, 120, 0.2);
+}
+
+.stat-number {
+  font-size: 3.5rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #a8a878, #d4d4a8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 1024px) {
+  .partners-title {
+    font-size: 2.5rem;
+  }
+
+  .partner-card {
+    width: 220px;
+    height: 150px;
+  }
+}
+
+@media (max-width: 768px) {
+  .partners-section-premium {
+    padding: 5rem 1rem;
+  }
+
+  .partners-title {
+    font-size: 2rem;
+  }
+
+  .partners-track-3d {
+    gap: 1.5rem;
+    animation: scroll3d 25s linear infinite;
+  }
+
+  .partner-card {
+    width: 180px;
+    height: 120px;
+  }
+
+  .partners-stats {
+    gap: 1.5rem;
+  }
+
+  .stat-number {
+    font-size: 2.5rem;
+  }
+
+  /* Disable heavy animations on mobile */
+  .floating-shape {
+    display: none;
+  }
+}

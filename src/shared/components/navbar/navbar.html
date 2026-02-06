@@ -1,0 +1,204 @@
+<nav class="pro-navbar" [class.scrolled]="isScrolled" dir="rtl">
+
+  <!-- Background Effects -->
+  <div class="navbar-bg"></div>
+  <div class="navbar-glow"></div>
+
+  <div class="navbar-container">
+
+    <!-- Logo Section -->
+    <a routerLink="/Home" class="logo-wrapper">
+      <div class="logo-circle">
+        <img src="/Images/FQ.png" alt="Four Quarter Logo" class="logo-img" />
+        <div class="logo-pulse"></div>
+      </div>
+      <div class="logo-text">
+        <span class="brand-name">فور كوورتر</span>
+        <span class="brand-slogan">للمقاولات والتعمير واللأستثمار</span>
+      </div>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <ul class="desktop-nav">
+      <li>
+        <a routerLink="/Home"
+           routerLinkActive="active-link"
+           [routerLinkActiveOptions]="{ exact: true }"
+           class="nav-link">
+          <svg class="link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+          </svg>
+          <span>الرئيسية</span>
+          <span class="link-underline"></span>
+        </a>
+      </li>
+
+      <li>
+        <a routerLink="/About"
+           routerLinkActive="active-link"
+           class="nav-link">
+          <svg class="link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span>من نحن</span>
+          <span class="link-underline"></span>
+        </a>
+      </li>
+
+      <li>
+        <a routerLink="/Contact"
+           routerLinkActive="active-link"
+           class="nav-link">
+          <svg class="link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+          </svg>
+          <span>تواصل معنا</span>
+          <span class="link-underline"></span>
+        </a>
+      </li>
+
+      <li>
+        <a
+
+           class="nav-link has-badge">
+          <svg class="link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
+          <span>المدونة</span>
+          <span class="new-label">
+            <span class="label-dot"></span>
+            جديد
+          </span>
+          <span class="link-underline"></span>
+        </a>
+      </li>
+    </ul>
+
+    <!-- Right Actions -->
+    <div class="navbar-actions">
+
+
+
+      <!-- Mobile Menu Toggle -->
+      <button class="menu-toggle"
+              (click)="toggleMenu()"
+              [class.active]="isMenuOpen"
+              aria-label="Toggle Menu">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" [class.open]="isMenuOpen">
+
+    <!-- Overlay -->
+    <div class="menu-overlay" (click)="toggleMenu()"></div>
+
+    <!-- Menu Panel -->
+    <div class="menu-panel">
+
+      <!-- Panel Header -->
+      <div class="panel-header">
+        <div class="panel-logo">
+          <img src="Images/Logo.png" alt="Logo" />
+          <div>
+            <h3>فور كوورتر</h3>
+            <p> للمقاولات والتعمير واللأستثمار</p>
+          </div>
+        </div>
+        <button class="close-btn" (click)="toggleMenu()">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Panel Menu -->
+      <ul class="panel-menu">
+        <li>
+          <a routerLink="/Home"
+             routerLinkActive="mobile-active"
+             [routerLinkActiveOptions]="{ exact: true }"
+             (click)="toggleMenu()">
+            <div class="menu-icon-wrapper">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+              </svg>
+            </div>
+            <span>الرئيسية</span>
+            <svg class="arrow-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+            </svg>
+          </a>
+        </li>
+
+        <li>
+          <a routerLink="/About"
+             routerLinkActive="mobile-active"
+             (click)="toggleMenu()">
+            <div class="menu-icon-wrapper">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <span>من نحن</span>
+            <svg class="arrow-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+            </svg>
+          </a>
+        </li>
+
+        <li>
+          <a routerLink="/Contact"
+             routerLinkActive="mobile-active"
+             (click)="toggleMenu()">
+            <div class="menu-icon-wrapper">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <span>تواصل معنا</span>
+            <svg class="arrow-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+            </svg>
+          </a>
+        </li>
+
+        <li>
+          <a routerLink="/Blogs"
+             routerLinkActive="mobile-active"
+             (click)="toggleMenu()">
+            <div class="menu-icon-wrapper">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+              </svg>
+            </div>
+            <span>المدونة</span>
+            <span class="mobile-badge">جديد</span>
+            <svg class="arrow-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+            </svg>
+          </a>
+        </li>
+      </ul>
+
+
+
+    </div>
+  </div>
+
+</nav>

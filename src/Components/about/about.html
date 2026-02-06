@@ -1,0 +1,932 @@
+<!-- =======================
+ HERO SECTION - PROFESSIONAL REDESIGN
+======================= -->
+
+<section class="relative min-h-screen bg-gray-50 overflow-hidden">
+  <!-- Hero Background with Parallax Effect -->
+  <div class="absolute inset-0">
+    <div class="relative h-full w-full overflow-hidden">
+      <!-- الصورة -->
+      <img
+        src="Images/AboutUs.jpg"
+        alt="شركة فور كوورتر للمقاولات والتعمير واللإستثمار"
+        class="w-full h-full object-cover scale-105 animate-slow-zoom"
+        loading="eager"
+      />
+
+      <!-- Gradient Overlays -->
+      <div class="absolute inset-0 bg-gradient-to-br from-black/70 via-black/60 to-black/70"></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"
+      ></div>
+
+      <!-- خلفية ديكورية متحركة -->
+      <div class="absolute inset-0 overflow-hidden pointer-events-none">
+        <div
+          class="absolute top-20 right-20 w-96 h-96 bg-[#a8a878] rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-blob"
+        ></div>
+        <div
+          class="absolute bottom-20 left-20 w-96 h-96 bg-[#a8a878] rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-blob animation-delay-2000"
+        ></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Content -->
+  <div class="relative z-10 flex items-center justify-center min-h-screen px-6 py-20">
+    <div class="max-w-5xl mx-auto text-center">
+      <!-- Badge -->
+      <div
+        class="inline-flex items-center gap-2 px-5 py-2.5 bg-white/10 backdrop-blur-md rounded-full border border-white/20 mb-8 animate-fade-in-down"
+      >
+        <span class="w-2 h-2 bg-[#a8a878] rounded-full animate-pulse"></span>
+        <span class="text-sm font-medium text-white" style="font-family: 'Cairo', sans-serif">
+          رواد في صناعة البناء والتشييد
+        </span>
+      </div>
+
+      <!-- العنوان الرئيسي -->
+      <h1
+        class="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-white mb-6 leading-tight animate-fade-in-up"
+        style="font-family: 'Cairo', sans-serif; animation-delay: 200ms"
+      >
+        شركة فور كوورتر
+        <span
+          class="block mt-2 bg-gradient-to-r from-[#a8a878] via-[#c4c498] to-[#a8a878] bg-clip-text text-transparent animate-gradient-x"
+        >
+          للمقاولات والتعمير واللأستثمار
+        </span>
+      </h1>
+
+      <!-- الوصف -->
+      <p
+        class="text-xl md:text-2xl text-gray-200 max-w-3xl mx-auto mb-10 leading-relaxed animate-fade-in-up"
+        style="font-family: 'Cairo', sans-serif; animation-delay: 400ms"
+      >
+        حلول إنشائية متكاملة ترتكز على الجودة، الخبرة، والالتزام
+      </p>
+
+      <!-- الأزرار -->
+      <div
+        class="flex flex-wrap gap-4 justify-center animate-fade-in-up"
+        style="animation-delay: 600ms"
+      >
+        <!-- <button class="group px-8 py-4 bg-gradient-to-r from-[#a8a878] to-[#8d8a60]
+                       text-white font-semibold rounded-xl hover:shadow-2xl
+                       hover:shadow-[#a8a878]/50 transition-all duration-500
+                       hover:-translate-y-1 inline-flex items-center gap-3"
+                style="font-family:'Cairo',sans-serif">
+          <span>استكشف مشاريعنا</span>
+          <svg class="w-5 h-5 transform group-hover:translate-x-1 transition-transform"
+               fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+          </svg>
+        </button> -->
+
+        <button
+          routerLink="/Contact"
+          class="group px-8 py-4 bg-white/10 backdrop-blur-md border-2 border-white/30 text-white font-semibold rounded-xl hover:bg-white/20 transition-all duration-300 hover:-translate-y-1 inline-flex items-center gap-3"
+          style="font-family: 'Cairo', sans-serif"
+        >
+          <span>تواصل معنا</span>
+          <svg
+            class="w-5 h-5 transform group-hover:scale-110 transition-transform"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <!-- مميزات سريعة -->
+      <div
+        class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 animate-fade-in-up"
+        style="animation-delay: 800ms"
+      >
+        <div
+          class="group bg-white/5 backdrop-blur-md rounded-2xl p-6 border border-white/10 hover:bg-white/10 hover:border-[#a8a878]/50 transition-all duration-500 hover:-translate-y-2"
+        >
+          <div
+            class="w-12 h-12 bg-[#a8a878]/20 rounded-xl flex items-center justify-center mb-4 mx-auto group-hover:scale-110 group-hover:rotate-6 transition-all duration-500"
+          >
+            <svg
+              class="w-6 h-6 text-[#a8a878]"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+              />
+            </svg>
+          </div>
+          <h4 class="text-white font-bold mb-1 text-sm" style="font-family: 'Cairo', sans-serif">
+            جودة معتمدة
+          </h4>
+          <p class="text-gray-300 text-xs" style="font-family: 'Cairo', sans-serif">معايير دولية</p>
+        </div>
+
+        <div
+          class="group bg-white/5 backdrop-blur-md rounded-2xl p-6 border border-white/10 hover:bg-white/10 hover:border-[#a8a878]/50 transition-all duration-500 hover:-translate-y-2"
+        >
+          <div
+            class="w-12 h-12 bg-[#a8a878]/20 rounded-xl flex items-center justify-center mb-4 mx-auto group-hover:scale-110 group-hover:rotate-6 transition-all duration-500"
+          >
+            <svg
+              class="w-6 h-6 text-[#a8a878]"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+              />
+            </svg>
+          </div>
+          <h4 class="text-white font-bold mb-1 text-sm" style="font-family: 'Cairo', sans-serif">
+            التزام دقيق
+          </h4>
+          <p class="text-gray-300 text-xs" style="font-family: 'Cairo', sans-serif">بالمواعيد</p>
+        </div>
+
+        <div
+          class="group bg-white/5 backdrop-blur-md rounded-2xl p-6 border border-white/10 hover:bg-white/10 hover:border-[#a8a878]/50 transition-all duration-500 hover:-translate-y-2"
+        >
+          <div
+            class="w-12 h-12 bg-[#a8a878]/20 rounded-xl flex items-center justify-center mb-4 mx-auto group-hover:scale-110 group-hover:rotate-6 transition-all duration-500"
+          >
+            <svg
+              class="w-6 h-6 text-[#a8a878]"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
+              />
+            </svg>
+          </div>
+          <h4 class="text-white font-bold mb-1 text-sm" style="font-family: 'Cairo', sans-serif">
+            فريق محترف
+          </h4>
+          <p class="text-gray-300 text-xs" style="font-family: 'Cairo', sans-serif">خبرات عالية</p>
+        </div>
+
+        <div
+          class="group bg-white/5 backdrop-blur-md rounded-2xl p-6 border border-white/10 hover:bg-white/10 hover:border-[#a8a878]/50 transition-all duration-500 hover:-translate-y-2"
+        >
+          <div
+            class="w-12 h-12 bg-[#a8a878]/20 rounded-xl flex items-center justify-center mb-4 mx-auto group-hover:scale-110 group-hover:rotate-6 transition-all duration-500"
+          >
+            <svg
+              class="w-6 h-6 text-[#a8a878]"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"
+              />
+            </svg>
+          </div>
+          <h4 class="text-white font-bold mb-1 text-sm" style="font-family: 'Cairo', sans-serif">
+            +200 مشروع
+          </h4>
+          <p class="text-gray-300 text-xs" style="font-family: 'Cairo', sans-serif">منجز بنجاح</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll Down Indicator -->
+  <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce-slow">
+    <div
+      class="flex flex-col items-center gap-2 text-white/80 cursor-pointer hover:text-white transition-colors"
+    >
+      <span class="text-xs font-medium" style="font-family: 'Cairo', sans-serif"
+        >تعرف على المزيد</span
+      >
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M19 14l-7 7m0 0l-7-7m7 7V3"
+        />
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- =======================
+ SERVICES SECTION - PROFESSIONAL REDESIGN
+======================= -->
+
+<section
+  class="relative py-20 lg:py-32 bg-gradient-to-b from-white via-gray-50 to-white overflow-hidden"
+>
+  <!-- خلفية ديكورية -->
+  <div class="absolute inset-0 overflow-hidden pointer-events-none">
+    <div
+      class="absolute top-40 -right-20 w-96 h-96 bg-[#a8a878] rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-blob"
+    ></div>
+    <div
+      class="absolute bottom-40 -left-20 w-96 h-96 bg-[#a8a878] rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-blob animation-delay-2000"
+    ></div>
+  </div>
+
+  <div class="relative container mx-auto px-6 lg:px-8">
+    <!-- Header -->
+    <div class="text-center mb-16 animate-fade-in-up">
+      <div
+        class="inline-flex items-center gap-2 px-4 py-2 bg-[#a8a878]/10 rounded-full border border-[#a8a878]/20 backdrop-blur-sm mb-6 animate-slide-down"
+      >
+        <svg class="w-4 h-4 text-[#a8a878]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+          />
+        </svg>
+        <span class="text-sm font-medium text-[#a8a878]" style="font-family: 'Cairo', sans-serif">
+          ما نقدمه
+        </span>
+      </div>
+
+      <h2
+        class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 animate-slide-up"
+        style="font-family: 'Cairo', sans-serif"
+      >
+        <span class="relative inline-block">
+          خدماتنا
+          <span class="text-[#a8a878]">الرئيسية</span>
+          <span
+            class="absolute -bottom-2 left-0 w-full h-1 bg-gradient-to-r from-[#a8a878] to-transparent animate-expand-width"
+          ></span>
+        </span>
+      </h2>
+
+      <p
+        class="text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed animate-fade-in"
+        style="font-family: 'Cairo', sans-serif; animation-delay: 200ms"
+      >
+        نوفر مجموعة شاملة من الخدمات الإنشائية والهندسية لتلبية احتياجات مشاريعكم
+      </p>
+    </div>
+
+    <!-- Services Grid -->
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
+      <!-- Service Card 1 -->
+      <div
+      dir="rtl"
+        class="group relative bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 border border-gray-100 hover:border-[#a8a878]/30 animate-fade-in-up overflow-hidden"
+        style="animation-delay: 300ms"
+      >
+        <!-- خلفية ديكورية -->
+        <div
+          class="absolute -top-10 -right-10 w-32 h-32 bg-[#a8a878]/5 rounded-full group-hover:scale-150 transition-transform duration-700"
+        ></div>
+
+        <!-- الأيقونة -->
+        <div class="relative mb-6">
+          <div
+            class="w-20 h-20 bg-gradient-to-br from-[#a8a878] to-[#8d8a60] rounded-2xl flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:rotate-6 transition-all duration-500"
+          >
+            <img
+              src="https://img.icons8.com/?size=100&id=9342&format=png&color=ffffff"
+              class="w-10 h-10 opacity-90"
+              alt="المقاولات العامة"
+            />
+          </div>
+        </div>
+
+        <!-- المحتوى -->
+        <h3
+          class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-[#a8a878] transition-colors duration-300"
+          style="font-family: 'Cairo', sans-serif"
+        >
+          المقاولات العامة
+        </h3>
+
+        <p class="text-gray-600 leading-relaxed mb-4" style="font-family: 'Cairo', sans-serif">
+          تنفيذ مشاريع البناء الحكومية والخاصة وتشطيب المباني والإشراف الهندسي الكامل
+        </p>
+
+        <!-- خط متحرك -->
+        <div
+          class="h-1 bg-gradient-to-r from-[#a8a878] to-transparent rounded-full transform origin-right scale-x-0 group-hover:scale-x-100 transition-transform duration-500"
+        ></div>
+      </div>
+
+      <!-- Service Card 2 -->
+      <div
+      dir="rtl"
+        class="group relative bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 border border-gray-100 hover:border-[#a8a878]/30 animate-fade-in-up overflow-hidden"
+        style="animation-delay: 400ms"
+      >
+        <div
+          class="absolute -top-10 -right-10 w-32 h-32 bg-[#a8a878]/5 rounded-full group-hover:scale-150 transition-transform duration-700"
+        ></div>
+
+        <div class="relative mb-6">
+          <div
+            class="w-20 h-20 bg-gradient-to-br from-[#a8a878] to-[#8d8a60] rounded-2xl flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:rotate-6 transition-all duration-500"
+          >
+            <img
+              src="https://img.icons8.com/?size=100&id=20390&format=png&color=ffffff"
+              class="w-10 h-10 opacity-90"
+              alt="الهياكل المعدنية"
+            />
+          </div>
+        </div>
+
+        <h3
+          class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-[#a8a878] transition-colors duration-300"
+          style="font-family: 'Cairo', sans-serif"
+        >
+          تصنيع وتركيب الهياكل المعدنية
+        </h3>
+
+        <p class="text-gray-600 leading-relaxed mb-4" style="font-family: 'Cairo', sans-serif">
+          تصميم وتنفيذ الهياكل المعدنية والمستودعات والمباني الصناعية وفق أعلى معايير الأمان والجودة
+        </p>
+
+        <div
+          class="h-1 bg-gradient-to-r from-[#a8a878] to-transparent rounded-full transform origin-right scale-x-0 group-hover:scale-x-100 transition-transform duration-500"
+        ></div>
+      </div>
+
+      <!-- Service Card 3 -->
+      <div
+      dir="rtl"
+        class="group relative bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 border border-gray-100 hover:border-[#a8a878]/30 animate-fade-in-up overflow-hidden"
+        style="animation-delay: 500ms"
+      >
+        <div
+          class="absolute -top-10 -right-10 w-32 h-32 bg-[#a8a878]/5 rounded-full group-hover:scale-150 transition-transform duration-700"
+        ></div>
+
+        <div class="relative mb-6">
+          <div
+            class="w-20 h-20 bg-gradient-to-br from-[#a8a878] to-[#8d8a60] rounded-2xl flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:rotate-6 transition-all duration-500"
+          >
+            <img
+              src="https://img.icons8.com/?size=100&id=I5gVRW50I5mu&format=png&color=ffffff"
+              class="w-10 h-10 opacity-90"
+              alt="الترميم"
+            />
+          </div>
+        </div>
+
+        <h3
+          class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-[#a8a878] transition-colors duration-300"
+          style="font-family: 'Cairo', sans-serif"
+        >
+          الترميم وإعادة التأهيل
+        </h3>
+
+        <p class="text-gray-600 leading-relaxed mb-4" style="font-family: 'Cairo', sans-serif">
+          ترميم المباني، إعادة التأهيل، أعمال الخرسانة، تحسين المنشآت القديمة ومعالجتها
+        </p>
+
+        <div
+          class="h-1 bg-gradient-to-r from-[#a8a878] to-transparent rounded-full transform origin-right scale-x-0 group-hover:scale-x-100 transition-transform duration-500"
+        ></div>
+      </div>
+
+      <!-- Service Card 4 -->
+      <div
+      dir="rtl"
+        class="group relative bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 border border-gray-100 hover:border-[#a8a878]/30 animate-fade-in-up overflow-hidden"
+        style="animation-delay: 600ms"
+      >
+        <div
+          class="absolute -top-10 -right-10 w-32 h-32 bg-[#a8a878]/5 rounded-full group-hover:scale-150 transition-transform duration-700"
+        ></div>
+
+        <div class="relative mb-6">
+          <div
+            class="w-20 h-20 bg-gradient-to-br from-[#a8a878] to-[#8d8a60] rounded-2xl flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:rotate-6 transition-all duration-500"
+          >
+            <img
+              src="https://img.icons8.com/?size=100&id=8149&format=png&color=ffffff"
+              class="w-10 h-10 opacity-90"
+              alt="التصاميم الهندسية"
+            />
+          </div>
+        </div>
+
+        <h3
+          class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-[#a8a878] transition-colors duration-300"
+          style="font-family: 'Cairo', sans-serif"
+        >
+          التصاميم والرسومات الهندسية
+        </h3>
+
+        <p class="text-gray-600 leading-relaxed mb-4" style="font-family: 'Cairo', sans-serif">
+          إعداد التصاميم الهندسية المعمارية والإنشائية والرسومات التنفيذية الدقيقة
+        </p>
+
+        <div
+          class="h-1 bg-gradient-to-r from-[#a8a878] to-transparent rounded-full transform origin-right scale-x-0 group-hover:scale-x-100 transition-transform duration-500"
+        ></div>
+      </div>
+
+      <!-- Service Card 5 -->
+      <div
+      dir="rtl"
+        class="group relative bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 border border-gray-100 hover:border-[#a8a878]/30 animate-fade-in-up overflow-hidden"
+        style="animation-delay: 700ms"
+      >
+        <div
+          class="absolute -top-10 -right-10 w-32 h-32 bg-[#a8a878]/5 rounded-full group-hover:scale-150 transition-transform duration-700"
+        ></div>
+
+        <div class="relative mb-6">
+          <div
+            class="w-20 h-20 bg-gradient-to-br from-[#a8a878] to-[#8d8a60] rounded-2xl flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:rotate-6 transition-all duration-500"
+          >
+            <img
+              src="https://img.icons8.com/?size=100&id=MgbllsWhY8QL&format=png&color=ffffff"
+              class="w-10 h-10 opacity-90"
+              alt="إدارة المشاريع"
+            />
+          </div>
+        </div>
+
+        <h3
+          class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-[#a8a878] transition-colors duration-300"
+          style="font-family: 'Cairo', sans-serif"
+        >
+          إدارة المشاريع
+        </h3>
+
+        <p class="text-gray-600 leading-relaxed mb-4" style="font-family: 'Cairo', sans-serif">
+          إدارة متكاملة للمشاريع من التخطيط إلى التسليم مع ضمان الجودة والالتزام بالجدول الزمني
+        </p>
+
+        <div
+          class="h-1 bg-gradient-to-r from-[#a8a878] to-transparent rounded-full transform origin-right scale-x-0 group-hover:scale-x-100 transition-transform duration-500"
+        ></div>
+      </div>
+
+      <!-- Service Card 6 -->
+      <div
+      dir="rtl"
+        class="group relative bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 border border-gray-100 hover:border-[#a8a878]/30 animate-fade-in-up overflow-hidden"
+        style="animation-delay: 800ms"
+      >
+        <div
+          class="absolute -top-10 -right-10 w-32 h-32 bg-[#a8a878]/5 rounded-full group-hover:scale-150 transition-transform duration-700"
+        ></div>
+
+        <div class="relative mb-6">
+          <div
+            class="w-20 h-20 bg-gradient-to-br from-[#a8a878] to-[#8d8a60] rounded-2xl flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:rotate-6 transition-all duration-500"
+          >
+            <img
+              src="https://img.icons8.com/?size=100&id=11683&format=png&color=ffffff"
+              class="w-10 h-10 opacity-90"
+              alt="الصيانة"
+            />
+          </div>
+        </div>
+
+        <h3
+          class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-[#a8a878] transition-colors duration-300"
+          style="font-family: 'Cairo', sans-serif"
+        >
+          الصيانة والتشغيل
+        </h3>
+
+        <p class="text-gray-600 leading-relaxed mb-4" style="font-family: 'Cairo', sans-serif">
+          خدمات صيانة دورية وطارئة للمنشآت والمباني مع فريق فني متخصص متاح على مدار الساعة
+        </p>
+
+        <div
+          class="h-1 bg-gradient-to-r from-[#a8a878] to-transparent rounded-full transform origin-right scale-x-0 group-hover:scale-x-100 transition-transform duration-500"
+        ></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Goals Section -->
+<!-- ✅ أضف هذا القسم الجديد قبل goals-section -->
+
+
+
+<!-- Partners Section - Premium Version -->
+<section class="partners-section-premium">
+  <div class="container">
+
+    <!-- Header with Animation -->
+    <div class="partners-header">
+      <span class="partners-badge">شركاؤنا</span>
+      <h2 class="partners-title">
+        <span class="gradient-text">نفخر بالشراكة مع</span>
+        <br>
+        قادة الصناعة في المملكة
+      </h2>
+      <p class="partners-subtitle">
+        نتعاون مع أفضل الشركات والمؤسسات لتقديم أعلى معايير الجودة
+      </p>
+      <div class="title-underline"></div>
+    </div>
+
+    <!-- Partners Slider with 3D Effect -->
+    <div class="partners-slider-3d">
+
+      <!-- Decorative Background -->
+      <div class="slider-bg-decoration">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+      </div>
+
+      <div class="partners-track-3d">
+
+        <!-- First Set -->
+        <div class="partner-card">
+          <div class="partner-card-inner">
+            <div class="partner-glow"></div>
+            <img src="/Images/aramco.png" alt="أرامكو السعودية" />
+            <div class="partner-overlay">
+              <p class="partner-name">أرامكو السعودية</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="partner-card">
+          <div class="partner-card-inner">
+            <div class="partner-glow"></div>
+            <img src="Images/almabani.jpg" alt="المباني" />
+            <div class="partner-overlay">
+              <p class="partner-name">المباني</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="partner-card">
+          <div class="partner-card-inner">
+            <div class="partner-glow"></div>
+            <img src="/Images/aramco.png" alt="أرامكو السعودية" />
+            <div class="partner-overlay">
+              <p class="partner-name">أرامكو السعودية</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="partner-card">
+          <div class="partner-card-inner">
+            <div class="partner-glow"></div>
+            <img src="Images/almabani.jpg" alt="المباني" />
+            <div class="partner-overlay">
+              <p class="partner-name">المباني</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Duplicate for Loop -->
+        <div class="partner-card">
+          <div class="partner-card-inner">
+            <div class="partner-glow"></div>
+            <img src="/Images/aramco.png" alt="أرامكو السعودية" />
+            <div class="partner-overlay">
+              <p class="partner-name">أرامكو السعودية</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="partner-card">
+          <div class="partner-card-inner">
+            <div class="partner-glow"></div>
+            <img src="Images/almabani.jpg" alt="المباني" />
+            <div class="partner-overlay">
+              <p class="partner-name">المباني</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="partner-card">
+          <div class="partner-card-inner">
+            <div class="partner-glow"></div>
+            <img src="/Images/aramco.png" alt="أرامكو السعودية" />
+            <div class="partner-overlay">
+              <p class="partner-name">أرامكو السعودية</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="partner-card">
+          <div class="partner-card-inner">
+            <div class="partner-glow"></div>
+            <img src="Images/almabani.jpg" alt="المباني" />
+            <div class="partner-overlay">
+              <p class="partner-name">المباني</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+  </div>
+</section>
+
+<!-- Goals Section -->
+<section class="goals-section">
+  <!-- ... باقي الكود ... -->
+</section>
+
+<!-- =======================
+ STATS SECTION - PROFESSIONAL REDESIGN
+ قسم الإحصائيات مع عدادات متحركة
+======================= -->
+
+<section
+  class="relative py-20 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 overflow-hidden"
+>
+  <!-- خلفية ديكورية متحركة -->
+  <div class="absolute inset-0 overflow-hidden pointer-events-none opacity-30">
+    <div
+      class="absolute top-20 right-40 w-96 h-96 bg-[#a8a878] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"
+    ></div>
+    <div
+      class="absolute bottom-20 left-40 w-96 h-96 bg-[#a8a878] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"
+    ></div>
+  </div>
+
+  <!-- Grid Pattern Overlay -->
+  <div
+    class="absolute inset-0 opacity-5"
+    style="
+      background-image: url(&quot;data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E&quot;);
+    "
+  ></div>
+
+  <div class="relative container mx-auto px-6 lg:px-8">
+    <!-- Grid الإحصائيات -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 lg:gap-12">
+      <!-- Stat 1 -->
+      <div class="group text-center animate-fade-in-up" style="animation-delay: 100ms">
+        <div class="relative inline-block mb-6">
+          <!-- دائرة خلفية متحركة -->
+          <div
+            class="absolute inset-0 bg-[#a8a878]/20 rounded-full blur-xl group-hover:scale-110 transition-transform duration-500"
+          ></div>
+
+          <!-- الأيقونة -->
+          <div
+            class="relative w-20 h-20 bg-gradient-to-br from-[#a8a878] to-[#8d8a60] rounded-2xl flex items-center justify-center mx-auto shadow-2xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-500"
+          >
+            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"
+              />
+            </svg>
+          </div>
+        </div>
+
+        <!-- العنوان -->
+        <h4
+          class="text-4xl md:text-5xl font-bold text-white mb-3 bg-gradient-to-r from-white via-gray-100 to-white bg-clip-text animate-gradient-x"
+          style="font-family: 'Cairo', sans-serif"
+        >
+          المملكة
+        </h4>
+
+        <!-- الوصف -->
+        <p class="text-gray-300 text-base" style="font-family: 'Cairo', sans-serif">
+          تغطية على مستوى المملكة
+        </p>
+
+        <!-- خط زخرفي -->
+        <div
+          class="mt-4 mx-auto w-16 h-1 bg-gradient-to-r from-transparent via-[#a8a878] to-transparent rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+        ></div>
+      </div>
+
+      <!-- Stat 2 -->
+      <div class="group text-center animate-fade-in-up" style="animation-delay: 200ms">
+        <div class="relative inline-block mb-6">
+          <div
+            class="absolute inset-0 bg-[#a8a878]/20 rounded-full blur-xl group-hover:scale-110 transition-transform duration-500"
+          ></div>
+
+          <div
+            class="relative w-20 h-20 bg-gradient-to-br from-[#a8a878] to-[#8d8a60] rounded-2xl flex items-center justify-center mx-auto shadow-2xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-500"
+          >
+            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"
+              />
+            </svg>
+          </div>
+        </div>
+
+        <h4
+          class="text-4xl md:text-5xl font-bold text-white mb-3 bg-gradient-to-r from-white via-gray-100 to-white bg-clip-text animate-gradient-x"
+          style="font-family: 'Cairo', sans-serif"
+        >
+          <span class="counter" data-target="200">100</span>+
+        </h4>
+
+        <p class="text-gray-300 text-base" style="font-family: 'Cairo', sans-serif">
+          مشروع كبير منجز
+        </p>
+
+        <div
+          class="mt-4 mx-auto w-16 h-1 bg-gradient-to-r from-transparent via-[#a8a878] to-transparent rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+        ></div>
+      </div>
+
+      <!-- Stat 3 -->
+      <div class="group text-center animate-fade-in-up" style="animation-delay: 300ms">
+        <div class="relative inline-block mb-6">
+          <div
+            class="absolute inset-0 bg-[#a8a878]/20 rounded-full blur-xl group-hover:scale-110 transition-transform duration-500"
+          ></div>
+
+          <div
+            class="relative w-20 h-20 bg-gradient-to-br from-[#a8a878] to-[#8d8a60] rounded-2xl flex items-center justify-center mx-auto shadow-2xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-500"
+          >
+            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+              />
+            </svg>
+          </div>
+        </div>
+
+        <h4
+          class="text-4xl md:text-5xl font-bold text-white mb-3 bg-gradient-to-r from-white via-gray-100 to-white bg-clip-text animate-gradient-x"
+          style="font-family: 'Cairo', sans-serif"
+        >
+          <span class="counter" data-target="100">100</span>%
+        </h4>
+
+        <p class="text-gray-300 text-base" style="font-family: 'Cairo', sans-serif">
+          الالتزام بالجودة
+        </p>
+
+        <div
+          class="mt-4 mx-auto w-16 h-1 bg-gradient-to-r from-transparent via-[#a8a878] to-transparent rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+        ></div>
+      </div>
+
+      <!-- Stat 4 -->
+      <div class="group text-center animate-fade-in-up" style="animation-delay: 400ms">
+        <div class="relative inline-block mb-6">
+          <div
+            class="absolute inset-0 bg-[#a8a878]/20 rounded-full blur-xl group-hover:scale-110 transition-transform duration-500"
+          ></div>
+
+          <div
+            class="relative w-20 h-20 bg-gradient-to-br from-[#a8a878] to-[#8d8a60] rounded-2xl flex items-center justify-center mx-auto shadow-2xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-500"
+          >
+            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"
+              />
+            </svg>
+          </div>
+        </div>
+
+        <h4
+          class="text-4xl md:text-5xl font-bold text-white mb-3 bg-gradient-to-r from-white via-gray-100 to-white bg-clip-text animate-gradient-x"
+          style="font-family: 'Cairo', sans-serif"
+        >
+          <span class="counter" data-target="60">60</span>+
+        </h4>
+
+        <p class="text-gray-300 text-base" style="font-family: 'Cairo', sans-serif">
+          فيلا سكنية منفذة
+        </p>
+
+        <div
+          class="mt-4 mx-auto w-16 h-1 bg-gradient-to-r from-transparent via-[#a8a878] to-transparent rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+        ></div>
+      </div>
+    </div>
+
+    <!-- Separator Line -->
+    <div class="mt-16 mb-8">
+      <div class="h-px bg-gradient-to-r from-transparent via-gray-700 to-transparent"></div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="text-center animate-fade-in-up" style="animation-delay: 500ms">
+      <h3
+        class="text-2xl md:text-3xl font-bold text-white mb-4"
+        style="font-family: 'Cairo', sans-serif"
+      >
+        هل أنت مستعد لبدء مشروعك القادم؟
+      </h3>
+      <p class="text-gray-300 mb-8 max-w-2xl mx-auto" style="font-family: 'Cairo', sans-serif">
+        انضم إلى مئات العملاء الذين وثقوا بنا لتحقيق مشاريعهم بأعلى معايير الجودة
+      </p>
+      <button
+       type="button"
+        routerLink="/Contact"
+        routerLinkActive="active"
+        class="group px-8 py-4 bg-white text-gray-900 font-semibold rounded-xl hover:bg-[#a8a878] hover:text-white transition-all duration-500 hover:shadow-2xl hover:shadow-[#a8a878]/50 hover:-translate-y-1 inline-flex items-center gap-3"
+        style="font-family: 'Cairo', sans-serif"
+      >
+        <span>ابدأ مشروعك الآن</span>
+        <svg
+          class="w-5 h-5 transform group-hover:translate-x-1 transition-transform"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M15 19l-7-7 7-7"
+          />
+        </svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- JavaScript للعداد المتحرك -->
+<script>
+  // Counter Animation
+  function animateCounter() {
+    const counters = document.querySelectorAll('.counter');
+
+    counters.forEach((counter) => {
+      const target = parseInt(counter.getAttribute('data-target'));
+      const duration = 2000; // 2 seconds
+      const increment = target / (duration / 16); // 60fps
+      let current = 0;
+
+      const updateCounter = () => {
+        current += increment;
+        if (current < target) {
+          counter.textContent = Math.ceil(current);
+          requestAnimationFrame(updateCounter);
+        } else {
+          counter.textContent = target;
+        }
+      };
+
+      updateCounter();
+    });
+  }
+
+  // تشغيل العداد عند ظهور القسم
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          animateCounter();
+          observer.disconnect(); // تشغيل مرة واحدة فقط
+        }
+      });
+    },
+    { threshold: 0.5 },
+  );
+
+  // مراقبة قسم الإحصائيات
+  const statsSection = document.querySelector('section'); // عدّل حسب selector الصحيح
+  if (statsSection) {
+    observer.observe(statsSection);
+  }
+</script>

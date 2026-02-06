@@ -1,0 +1,49 @@
+<div class="fl-widget-root" role="complementary" aria-label="Four Location Widget">
+
+  <a href="https://fourlocation.com"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="fl-btn"
+     (mouseenter)="onButtonHover()"
+     (click)="onButtonClick()"
+     aria-label="زيارة موقع فور لوكيشن العقارية">
+
+    <div class="fl-btn-bg"></div>
+
+    <div class="fl-logo">
+      <div class="fl-logo-glow"></div>
+      <img
+        src="/Images/FL2.png"
+        alt="Four Location Logo"
+        class="fl-logo-img"
+      />
+    </div>
+
+    <span class="fl-pulse"></span>
+    <span class="fl-pulse-2"></span>
+  </a>
+
+  <div class="fl-label"
+       [class.fl-show]="isLabelVisible && !hasSeenLabel"
+       role="tooltip">
+    <div class="fl-content">
+      <div class="fl-header">
+        <svg class="fl-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+        </svg>
+        <span class="fl-title">فور لوكيشن العقارية</span>
+      </div>
+      <p class="fl-subtitle">منصة تسويق عقاري</p>
+    </div>
+
+    <button class="fl-close"
+            type="button"
+            (click)="onCloseClick($event)"
+            aria-label="إغلاق">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+  </div>
+</div>
